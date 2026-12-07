@@ -1,7 +1,7 @@
 "use strict";
 /*
  * Laboration 5 - Studentkortsgenerator
- * Namn: DITT NAMN
+ * Namn: Sussan Castro Vivanco
  */
 
 // Hämta element från DOM
@@ -223,7 +223,6 @@ function loadHistory() {
  */
 function renderHistory() {
     // Rensa tidigare visad historik
-    historySection.innerHTML ="";
     // Skriv ut innehållet i history till DOM
 }
 
