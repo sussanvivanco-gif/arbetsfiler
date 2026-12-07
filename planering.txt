@@ -1,0 +1,6 @@
+1. Hämta in formulär
+2. Validera fälten
+3. Skriv ut felmeddelanden
+4. Lagra användare till lsitan 
+5. Skriv ut användare till sidan
+6. Rensa formulär
